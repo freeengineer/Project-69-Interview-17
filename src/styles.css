@@ -1,0 +1,60 @@
+.App {
+  font-family: sans-serif;
+  text-align: center;
+}
+
+body {
+  background: url("https://www.esciencecenter.nl/wp-content/uploads/2022/04/Resilience-and-Cyber-Security-of-Integrated-Cyber-Physical-Energy-Systems-RESCUE-scaled.jpg");
+  background-repeat: no-repeat;
+  background-position: center center;
+  background-size: cover;
+  background-attachment: fixed;
+}
+
+.lock-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 200px;
+}
+
+.display-box {
+  width: 260px;
+  height: 60px;
+  border: 2px solid black;
+  font-size: 24px;
+  text-align: center;
+  line-height: 60px;
+  background-color: rgb(169, 202, 255);
+}
+
+.display-box.error {
+  background-color: #b32a2a;
+}
+
+.keypad {
+  display: grid;
+  grid-template-columns: repeat(3, 90px);
+}
+
+.key {
+  width: 90px;
+  height: 90px;
+  font-size: 24px;
+  border: 1px solid black;
+  background: rgb(169, 202, 255);
+  cursor: pointer;
+}
+
+.error-message {
+  color: red;
+  margin-top: 10px;
+  text-align: center;
+}
+
+.unlocked-message {
+  color: white;
+  text-align: center;
+  font-size: 3rem;
+  margin-top: 50px;
+}
